@@ -1,6 +1,6 @@
 Welcome to the TSProject wiki!
 
-# Decription
+# Description
 
 The objective of this project is to implement some algorithms for solving the Traveling Salesman
 Problem (TSP), to provide an experimental study of their running time and the quality of the solutions
@@ -34,13 +34,13 @@ the level of sparsity of the problem (i.e. level of connectivity), a range over 
 distribution for generating the weights,...
 Your evaluation must also include existing benchmarks available at the given URL where the optimal
 solution is generally known (you may propose other existing databases):
-[Found under symmetric TSP](https://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95)
+[Found under symmetric TSP.](https://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95)
 
 You have to provide a full and rigorous experimental study to illustrate the different strong and
-weak points of each algorithm. In particular, it is expected that the effciency and the quality of the
+weak points of each algorithm. In particular, it is expected that the efficiency and the quality of the
 solutions are studied with care.
 The project can be done in a group of 4 or 5 students, and each student must program at least one
-algorithm. We are using _python_ in this project.
+algorithm. *We are using _python_ in this project*.
 
 # What to sent
 
