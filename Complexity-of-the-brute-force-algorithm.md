@@ -24,7 +24,7 @@ The only case where the first and second type of redundacy overlap is for n=2 wh
 
 for a graph of nodes 1,2,3 the complexity is 2!/2 x 3 = 1 x 3 since there is only one way to traverse the graph.
 
-* 1,2,3
+* 1,2,3,1
 
 for a graph of nodes 1,2,3,4 the compexity is 3!/2 x 4 = 3 x 4 since there are three *different* ways to traverse the graph:
 
