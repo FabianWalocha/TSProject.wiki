@@ -19,7 +19,7 @@ By fixing the first node, we can take it out of the box thus avoiding the first 
 The second type of redundancy can be avoided by halving the number of counted paths (since every path also has a path back).
 The only case where the first and second type of redundacy overlap is for n=2 which is a boring case.
 
-=> **O(((n-1)!)/2 x n)** (for n>2...)
+=> **O(((n-1)!)/2 x n)** for n>2
 
 ## Examples
 
