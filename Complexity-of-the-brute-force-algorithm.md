@@ -7,13 +7,16 @@ A path P1 is considered *the same* as another path $P_2$ if:
 The starting point can be fixed since it does not matter at which point you start in your loop regarding the overall cost. We can fix the point for all loops to $A_1$ so we don't have to care about the first possible problem anymore.
 
 In oder to iterate over all possible paths, you can simply count all drawings without repitition from the set of nodes. Afterwards, you just have to return to the same node you started from.
-=> O(n!)
+
+=> *O(n!)*
 
 By fixing the first node, we can take it out of the box to avoid repitions.
-=> O((n-1)!)
+
+=> *O((n-1)!)*
 
 The second type of redundancy can be avoided by halving the number of counted paths (since every path also has a path back).
 The only case where the first and second type of redundacy overlaps is for n=2 which is a boring case.
-=> O(((n-1)!)/2) for n>2
+
+=> *O(((n-1)!)/2)* for n>2
 
 
