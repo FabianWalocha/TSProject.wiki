@@ -10,7 +10,7 @@ The starting point can be fixed since it does not matter at which point you star
 
 In oder to iterate over all possible paths, you can simply count all drawings without repitition from the set of nodes. Afterwards, you just have to return to the same node you started from.
 
-=> **O(n! x n)** Comment: You multiply by *n* since you have to calculate the cost for each pair in each path anyway.
+=> **O(n! x n)** Comment: You multiply by *n* since you have to calculate the cost in each path anyway.
 
 By fixing the first node, we can take it out of the box thus avoiding the first type of redundancy.
 
