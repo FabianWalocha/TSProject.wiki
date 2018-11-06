@@ -3,7 +3,7 @@
 The goal of the brute force algorithm of the TSP is to iterate over all possible *different* ways to traverse a graph by not visiting a node twice and returning back to the starting node at the end and select the path with the lowest cost associated to it.
 
 A path P1 is considered *the same* as another path P2 if:
-* there exists and index shift such that: P1[i] = P2[mod(i+k)] for all i and a fixed k, n being the number of nodes 
+* there exists and index shift such that: P1[i] = P2[mod(i+k)] for all i and a fixed k, n being the number of nodes  (i.e. you just rotate the indices in your order)
 * there exists an index shift such that P1[i] = P2[n+1-i] (i.e. you traverse the path backwards)
 
 In oder to iterate over all possible paths, you can simply count all drawings without repetition from the set of nodes. Afterwards, you just have to return to the same node you started from.
