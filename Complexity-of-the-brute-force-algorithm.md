@@ -6,13 +6,12 @@ A path P1 is considered *the same* as another path P2 if:
 * there exists and index shift such that: P1[i] = P2[mod(i+k)] for all i and a fixed k, n being the number of nodes 
 * there exists an index shift such that P1[i] = P2[n+1-i] (i.e. you traverse the path backwards)
 
-The starting point can be fixed since it does not matter at which point you start in your loop regarding the overall cost. We can fix the point for all loops to A1 so we don't have to care about the first possible problem anymore.
-
-In oder to iterate over all possible paths, you can simply count all drawings without repitition from the set of nodes. Afterwards, you just have to return to the same node you started from.
+In oder to iterate over all possible paths, you can simply count all drawings without repetition from the set of nodes. Afterwards, you just have to return to the same node you started from.
 
 => **O(n! x n)** Comment: You multiply by *n* since you have to calculate the cost in each path anyway.
 
-By fixing the first node, we can take it out of the box thus avoiding the first type of redundancy.
+The starting point can be fixed since it does not matter at which point you start in your loop regarding the overall cost. 
+By fixing the first node, we can take it out of the box and avoid the first type of redundancy.
 
 => **O((n-1)! x n) = O(n!)**
 
