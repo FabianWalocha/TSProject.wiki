@@ -40,7 +40,7 @@ You have to provide a full and rigorous experimental study to illustrate the dif
 weak points of each algorithm. In particular, it is expected that the efficiency and the quality of the
 solutions are studied with care.
 The project can be done in a group of 4 or 5 students, and each student must program at least one
-algorithm. *We are using _python_ in this project*.
+algorithm.
 
 # What to sent
 
