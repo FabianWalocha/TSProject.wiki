@@ -16,7 +16,7 @@ By fixing the first node, we can take it out of the box and avoid the first type
 => **O((n-1)! x n) = O(n!)**
 
 The second type of redundancy can be avoided by halving the number of counted paths (since every path also has a path back).
-The only case where the first and second type of redundacy overlap is for n=2 which is a boring case.
+The only case where the first and second type of redundancy overlap is for n=2 which is a boring case.
 
 => **O(((n-1)!)/2 x n)** for n>2
 
@@ -26,7 +26,7 @@ for a graph of nodes 1,2,3 the complexity is 2!/2 x 3 = 1 x 3 since there is onl
 
 * 1,2,3,1
 
-for a graph of nodes 1,2,3,4 the compexity is 3!/2 x 4 = 3 x 4 since there are three *different* ways to traverse the graph:
+for a graph of nodes 1,2,3,4 the complexity is 3!/2 x 4 = 3 x 4 since there are three *different* ways to traverse the graph:
 
 * 1,2,3,4,1
 * 1,2,4,3,1
