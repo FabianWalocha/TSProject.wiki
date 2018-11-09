@@ -34,7 +34,7 @@ the level of sparsity of the problem (i.e. level of connectivity), a range over 
 distribution for generating the weights,...
 Your evaluation must also include existing benchmarks available at the given URL where the optimal
 solution is generally known (you may propose other existing databases):
-[Found under symmetric TSP.](https://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95)
+https://www.iwr.uni-heidelberg.de/groups/comopt/software/TSPLIB95
 
 You have to provide a full and rigorous experimental study to illustrate the different strong and
 weak points of each algorithm. In particular, it is expected that the efficiency and the quality of the
